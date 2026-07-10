@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Landing from './components/Landing';
 import Intake from './components/Intake';
 import Assessment from './components/Assessment';
@@ -39,6 +40,7 @@ export default function App() {
       {stage === STAGES.REPORT && scores && (
         <Report scores={scores} styleResult={styleResult} intake={intake} />
       )}
+      <Analytics />
     </>
   );
 }
